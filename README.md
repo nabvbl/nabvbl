@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Nabil!</h1>
 
 <p align="center">
-  💻 Cybersecurity Diploma Student | 🐟 Fish Bro Founder | 🧠 Digital Forensics Enthusiast
+  💻 Cybersecurity Diploma Student | 🧠 Digital Forensics Enthusiast
 </p>
 
 <h2 align="center">
@@ -12,8 +12,7 @@
 
 ### 🚀 About Me
 
-- 🎓 Currently pursuing Diploma in **Computer Science (Cyber Security)** @ UNIMY  
-- 📦 Founder of **Fish Bro** – selling fresh red tilapia & catfish using RAS & aquaponic systems  
+- 🎓 Currently pursuing Diploma in **Computer Science (Cyber Security)** @ UNIMY    
 - 📈 Started selling online products & game accounts since 2020  
 - 🔐 Passionate about **Digital Forensics, Visual Cryptography, Linux, IoT security**
 
