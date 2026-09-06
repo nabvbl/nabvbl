@@ -23,8 +23,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/HTML5-e34c26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </p>
 
 ---
@@ -33,6 +35,7 @@
 
 | Project | Description |
 |--------|-------------|
+| ⚡ [SnapNotes](https://github.com/nabvbl/snapnotes) | Privacy-first Chrome extension for screenshot OCR, translate & study notes. Published on Chrome Web Store. Built with MV3 + Tesseract.js — 100% offline, zero data collection. |
 | 🕵️‍♂️ [Visual Cryptography System](https://github.com/nabvbl/visual-cryptography-python) | Encrypt & decrypt images using Python (Pillow, NumPy, Tkinter) |
 
 ---
