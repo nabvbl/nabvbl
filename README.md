@@ -14,7 +14,6 @@
 - 🔐 Vice President, UNIMY Cybersecurity Club | SRC Representative
 - ⚡ Published my first Chrome extension: [SnapNotes](https://github.com/nabvbl/snapnotes) — privacy-first OCR & study notes
 - 🧠 Passionate about **Digital Forensics, Cryptography, Vulnerability Assessment**
-- 💼 Available for **3-month internship** (Sept – Dec 2026)
 
 ---
 
