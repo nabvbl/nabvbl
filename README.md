@@ -3,7 +3,6 @@
   💻 Cybersecurity Diploma Student | 🧠 Digital Forensics & Chrome Extension Dev
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=C6F04C&center=true&vCenter=true&width=435&lines=Cyber+Security+Student;Chrome+Extension+Developer;Seeking+Internship+Sept-Dec+2026;Digital+Forensics+Enthusiast" alt="Typing SVG" />
 </p>
 
 ---
@@ -64,5 +63,4 @@
   <a href="https://www.linkedin.com/in/mohd-nabil-bin-arjuna-68224726b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:mohdnabil805@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/nabvbl/snapnotes"><img src="https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Open_to_Internship-7E57C2?style=for-the-badge"/>
 </p>
