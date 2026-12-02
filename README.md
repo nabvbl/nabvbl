@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-- 🎓 **Diploma in Computer Science (Cyber Security)** @ UNIMY — Dean's List, CGPA 3.30
+- 🎓 **Diploma in Computer Science (Cyber Security)** @ UNIMY — Dean's List, CGPA 3.49
 - 🔐 Vice President, UNIMY Cybersecurity Club | SRC Representative
 - ⚡ Published my first Chrome extension: [SnapNotes](https://github.com/nabvbl/snapnotes) — privacy-first OCR & study notes
 - 🧠 Passionate about **Digital Forensics, Cryptography, Vulnerability Assessment**
