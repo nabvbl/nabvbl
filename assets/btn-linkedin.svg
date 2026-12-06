@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="134" height="36" viewBox="0 0 134 36">
-  <rect x="1" y="1" width="132" height="34" rx="7" fill="#11151C" stroke="#212936" stroke-width="1.2"/>
-  <circle cx="18" cy="18" r="3.5" fill="#06B6D4"/>
-  <text x="30" y="22.5" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#E6EDF3">LinkedIn</text>
-  <text x="118" y="22.5" font-family="'Cascadia Mono', monospace" font-size="12" fill="#8B949E" text-anchor="end">↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="38" viewBox="0 0 42 38" role="img" aria-label="LinkedIn">
+  <rect x="1" y="1" width="40" height="36" rx="8" fill="#11151C" stroke="#212936" stroke-width="1.2"/>
+  <g transform="translate(11, 9)">
+    <rect x="0" y="0" width="20" height="20" rx="3.5" fill="#0A66C2"/>
+    <circle cx="5.4" cy="5.5" r="1.4" fill="#FFFFFF"/>
+    <rect x="4.1" y="8.2" width="2.6" height="7.8" rx="0.4" fill="#FFFFFF"/>
+    <path d="M9.1 8.2h2.4v1.1h.03c.34-.64 1.18-1.32 2.43-1.32 2.6 0 3.08 1.71 3.08 3.93V16h-2.6v-3.6c0-.86-.02-1.97-1.2-1.97-1.2 0-1.38.94-1.38 1.9V16H9.1V8.2z" fill="#FFFFFF"/>
+  </g>
 </svg>

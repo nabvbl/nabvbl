@@ -14,31 +14,18 @@
 
   <p>
     <a href="https://www.linkedin.com/in/mohd-nabil-bin-arjuna-68224726b">
-      <img src="assets/btn-linkedin.svg" alt="LinkedIn" height="36" />
+      <img src="assets/btn-linkedin.svg" alt="LinkedIn" height="38" />
     </a>
     &nbsp;
     <a href="mailto:mohdnabil805@gmail.com">
-      <img src="assets/btn-email.svg" alt="Email" height="36" />
+      <img src="assets/btn-email.svg" alt="Email" height="38" />
     </a>
     &nbsp;
     <a href="https://nabvbl.my">
-      <img src="assets/btn-website.svg" alt="Personal Portfolio — nabvbl.my" height="36" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/nabvbl/kestrel">
-      <img src="assets/btn-kestrel.svg" alt="Featured Project — Kestrel (x64)" height="36" />
+      <img src="assets/btn-website.svg" alt="Personal Portfolio — nabvbl.my" height="38" />
     </a>
   </p>
 </div>
-
----
-
-## About Me
-
-- **Education:** Diploma in Computer Science (Cyber Security) at **UNIMY** *(Jul 2023 – Expected Dec 2026)* — **CGPA 3.49**, **Dean's List (2 consecutive semesters)**
-- **Leadership:** **Vice President**, UNIMY Cybersecurity Club *(2025 – 2026)* · **Student Representative Council (SRC) Representative** *(2024 / 2025)*
-- **Technical Focus:** Cybersecurity · Digital Forensics · Reverse Engineering · Systems & Security Tooling · Browser Extension Development · AI Operations
-- **Core Interests:** Win32 process internals and memory analysis, OWASP/RBAC application hardening, privacy-first local tooling, and self-hosted Linux/Docker infrastructure
 
 ---
 
@@ -132,10 +119,7 @@
 ## GitHub Activity & Telemetry
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nabvbl&bg_color=0D1117&color=8B949E&line=06B6D4&point=38BDF8&area=true&area_color=06B6D4&hide_border=false&border_color=212936" alt="Mohd Nabil GitHub Contribution Graph" width="100%" />
-  <br /><br />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nabvbl&show_icons=true&bg_color=0D1117&border_color=212936&title_color=06B6D4&icon_color=38BDF8&text_color=E6EDF3&hide_border=false" alt="Mohd Nabil GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabvbl&layout=compact&bg_color=0D1117&border_color=212936&title_color=06B6D4&text_color=E6EDF3&hide_border=false" alt="Top Languages" />
+  <img src="assets/github-telemetry.svg" alt="Mohd Nabil GitHub Contribution Graph, Account Telemetry, and Language Distribution" width="100%" />
 </div>
 
 ---
