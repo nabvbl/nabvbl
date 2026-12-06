@@ -4,7 +4,7 @@
   <br /><br />
 
   <h3>Building software, exploring systems, and developing practical security tools.</h3>
-  <p>Cybersecurity student interested in systems engineering, reverse engineering, digital forensics, browser technologies, and software development.</p>
+  <p>Final-year Cybersecurity student interested in systems engineering, reverse engineering, digital forensics, AI automation, and application security.</p>
 
   <p>
     <a href="https://nabvbl.my">
@@ -35,10 +35,21 @@
 
 ## About Me
 
-- **Education:** Diploma in Computer Science (Cyber Security) at **UNIMY** — **Dean's List**, **CGPA 3.49**
-- **Leadership:** **Vice President**, UNIMY Cybersecurity Club · **Student Representative Council (SRC) Representative**
-- **Technical Focus:** Cybersecurity · Digital Forensics · Reverse Engineering · Systems & Security Tooling · Browser Extension Development
-- **Core Interests:** Win32 process internals and memory analysis, privacy-first local tooling, automated reconnaissance, and practical security engineering
+- **Education:** Diploma in Computer Science (Cyber Security) at **UNIMY** *(Jul 2023 – Expected Dec 2026)* — **CGPA 3.49**, **Dean's List (2 consecutive semesters)**
+- **Leadership:** **Vice President**, UNIMY Cybersecurity Club *(2025 – 2026)* · **Student Representative Council (SRC) Representative** *(2024 / 2025)*
+- **Technical Focus:** Cybersecurity · Digital Forensics · Reverse Engineering · Systems & Security Tooling · Browser Extension Development · AI Operations
+- **Core Interests:** Win32 process internals and memory analysis, OWASP/RBAC application hardening, privacy-first local tooling, and self-hosted Linux/Docker infrastructure
+
+---
+
+## Experience
+
+**IT & AI Operations Intern — AdDar Global Sdn. Bhd. (Addar Beauty)** · Kuala Lumpur · *Sep 2026 – Dec 2026*
+
+- **Application Security (OWASP A01):** Conducted a security audit on an internal PHP/MySQL CRM and remediated Broken Access Control vulnerabilities by engineering **Role-Based Access Control (RBAC)** across sales agent and admin tiers.
+- **AI & Messaging Workflows:** Architected multi-agent AI customer service and sales workflows across WhatsApp and social channels, plus an 18-branch comment classification engine with keyword/negation filtering and 48-hour cooldown deduplication.
+- **Operations Automation:** Automated daily e-commerce order reconciliation via Google Apps Script (`100+` daily transactions, eliminating ~1.5 hours of daily manual audit work) and deployed a Python + Linux cron scheduler across `10` official brand pages.
+- **Technical Leadership:** Interviewed and technically evaluated prospective IT interns and authored system SOPs and handover documentation.
 
 ---
 
@@ -74,14 +85,14 @@
 
 <br />
 
-### Skyra — Bug Bounty Reconnaissance Pipeline (`Private Repository`)
+### Skyra — Self-Hosted AI Assistant & Recon Pipeline (`Private Repository`)
 
-> Automated subdomain enumeration and vulnerability scanning pipeline tested against authorized HackerOne scope targets.
+> Self-hosted personal AI assistant on Oracle Cloud ARM paired with an automated bug bounty reconnaissance pipeline tested against authorized HackerOne scope targets.
 
-<img src="assets/project-skyra.png" alt="Skyra — Automated bug bounty reconnaissance pipeline terminal output" width="100%" />
+<img src="assets/project-skyra.png" alt="Skyra — Self-hosted AI assistant and automated bug bounty reconnaissance pipeline" width="100%" />
 
-- **Stack:** `Bash` · `Linux` · `subfinder` · `httpx` · `waybackurls` · `nuclei`
-- **Architecture:** Modular CLI workflow chaining `subfinder → httpx → waybackurls → nuclei` for rapid attack-surface discovery and repeatable reconnaissance.
+- **Stack:** `Oracle Cloud (OCI)` · `Python` · `Bash` · `Linux` · `subfinder` · `httpx` · `waybackurls` · `nuclei`
+- **Architecture:** Multi-provider LLM routing with Telegram gateway and automated failover powering MT5 balance collectors, XAUUSD news alerts, Tuya IoT control, and a repeatable `subfinder → httpx → waybackurls → nuclei` attack-surface mapping pipeline.
 
 <br />
 
@@ -98,22 +109,23 @@
 
 ## More Projects
 
+- **Web-Based Vulnerability Scanner** *(Final Year Project · Top 1 Best Poster)* · `Python` `Nmap` — Automated network-layer security auditing prototype with log analysis, severity classification, and centralized remediation dashboard.
+- **MailVault / Mailbox** *(Private Repository)* · `Next.js` `Fastify` `PostgreSQL` `Prisma` `Docker` / `Flask` `IMAP` — Self-hosted multi-Gmail vault with unified three-pane inbox, one-click OTP extraction, encrypted credentials, `Argon2` password hashing, and localhost-bound `Tailscale` isolation.
+- **Boss Tracker** *(Private Repository)* · `Python` `Flask` `SQLite` `MQL5` — Real-time trading operations dashboard with automated MT5 balance import via REST API, equity curve, win-rate, and deposit-aware P&L analytics.
 - **[Visual Cryptography](https://github.com/nabvbl/visual-cryptography-python)** · `Python` `Pillow` `NumPy` `Tkinter` — Encrypts and reconstructs black-and-white images using two visual cryptography shares.
-- **Boss Tracker** *(Private Repository)* · `Python` `Flask` `SQLite` `MT5` — Real-time trading operations dashboard with automated MetaTrader 5 balance import, equity curve, win-rate, and deposit-aware P&L analytics.
-- **Mailbox / MailVault** *(Private Repository)* · `Flask` `SQLite` `IMAP` / `Next.js` `Fastify` `PostgreSQL` — Multi-account Gmail and OTP hub with automatic OTP extraction and encrypted credential management.
 
 ---
 
 ## Technical Arsenal
 
 **Systems & Security**
-`Rust` · `Tauri v2` · `Win32 API` · `Python` · `Bash` · `Linux` · `Digital Forensics` · `Reverse Engineering` · `subfinder` · `httpx` · `nuclei` · `HIBP k-Anonymity`
+`Rust` · `Tauri v2` · `Win32 API` · `Python` · `Bash` · `Linux (Ubuntu/Debian)` · `OWASP Top 10` · `RBAC` · `VAPT` · `Digital Forensics` · `Reverse Engineering` · `Nmap` · `Nuclei` · `Burp Suite` · `subfinder` · `httpx` · `HIBP k-Anonymity`
 
-**Web & Extension Engineering**
-`TypeScript` · `JavaScript` · `React 19` · `Tailwind CSS` · `HTML / CSS` · `Chrome Extensions (MV3)` · `Tesseract.js (WASM)` · `IndexedDB`
+**Web, AI & Extension Engineering**
+`TypeScript` · `JavaScript` · `React 19` · `Next.js` · `Tailwind CSS` · `Chrome Extensions (MV3)` · `Tesseract.js (WASM)` · `IndexedDB` · `LLM API & Multi-Agent Workflows` · `Google Apps Script`
 
 **Backend & Infrastructure**
-`Flask` · `SQLite` · `PostgreSQL` · `IMAP` · `REST APIs` · `Git` · `Docker` · `Tailscale`
+`Flask` · `Fastify` · `PHP` · `SQL` · `PostgreSQL` · `SQLite` · `Prisma` · `MQL5` · `IMAP` · `REST APIs` · `Docker` · `Tailscale` · `Oracle Cloud (OCI)` · `Git`
 
 ---
 
@@ -131,9 +143,9 @@
 ## Education & Certifications
 
 **Academic & Campus Recognition**
-- **Diploma in Computer Science (Cyber Security)** — UNIMY *(Dean's List · CGPA 3.49)*
+- **Diploma in Computer Science (Cyber Security)** — UNIMY *(Jul 2023 – Expected Dec 2026 · CGPA 3.49 · Dean's List, 2 consecutive semesters)*
 - **Top 1 Best Poster** — Faculty Defense Showcase *(Web-Based Vulnerability Scanner, final-year project)*
-- **Leadership** — Vice President, UNIMY Cybersecurity Club · Student Representative Council (SRC) Representative
+- **Leadership** — Vice President, UNIMY Cybersecurity Club *(2025 – 2026)* · Student Representative Council (SRC) Representative *(2024 / 2025)*
 
 <details open>
 <summary><strong>6 Verified Security &amp; Computing Certifications</strong></summary>
