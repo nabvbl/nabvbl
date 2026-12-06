@@ -1,42 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280">
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E2530" stroke-width="0.7" stroke-opacity="0.55"/>
+    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#212936" stroke-width="0.8" stroke-opacity="0.65"/>
     </pattern>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#06B6D4"/>
-      <stop offset="0.65" stop-color="#38BDF8"/>
-      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.16" cy="0.5" r="0.45">
-      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#0D1117" stop-opacity="0"/>
+    <radialGradient id="leftGlow" cx="0.14" cy="0.5" r="0.38">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="rightGlow" cx="0.88" cy="0.5" r="0.32">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="frameBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151B24"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="cyanAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
   </defs>
 
+  <!-- Base Canvas -->
   <rect width="1280" height="280" fill="#0D1117"/>
-  <rect width="1280" height="280" fill="url(#grid)"/>
-  <rect width="1280" height="280" fill="url(#glow)"/>
+  <rect width="1280" height="280" fill="url(#techGrid)"/>
+  <rect width="1280" height="280" fill="url(#leftGlow)"/>
+  <rect width="1280" height="280" fill="url(#rightGlow)"/>
 
-  <!-- Subtle terminal / security telemetry motif on the right -->
-  <g font-family="JetBrains Mono, Cascadia Mono, Consolas, monospace" font-size="12" fill="#8B949E" opacity="0.25" text-anchor="end">
-    <text x="1220" y="70">$ whoami :: mohd_nabil (@nabvbl)</text>
-    <text x="1220" y="94">focus :: digital_forensics | memory_analysis | recon</text>
-    <text x="1220" y="118">org   :: UNIMY Cybersecurity Club (VP) &amp; SRC</text>
-    <text x="1220" y="182" fill="#38BDF8" opacity="0.8">projects :: kestrel · snapnotes · skyra · pwguard</text>
-    <text x="1220" y="206">status   :: Dean's List (CGPA 3.49)</text>
+  <!-- Subtle top & bottom hairlines -->
+  <line x1="0" y1="0.5" x2="1280" y2="0.5" stroke="#212936" stroke-width="1"/>
+  <line x1="0" y1="279.5" x2="1280" y2="279.5" stroke="#212936" stroke-width="1"/>
+
+  <!-- Left: Custom N_ Monogram inside geometric frame -->
+  <g transform="translate(56, 76)">
+    <rect x="0" y="0" width="128" height="128" rx="20" fill="url(#frameBg)" stroke="#212936" stroke-width="1.5"/>
+    <rect x="5" y="5" width="118" height="118" rx="16" fill="none" stroke="#06B6D4" stroke-opacity="0.3" stroke-width="1"/>
+    <path d="M16 12 H26 M12 16 V26" stroke="#06B6D4" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M102 12 H112 M116 16 V26" stroke="#06B6D4" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M12 102 V112 M16 116 H26" stroke="#06B6D4" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M116 102 V112 M102 116 H112" stroke="#06B6D4" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M32 86 V42 H42 L64 72 V42 H74 V86 H64 L42 56 V86 Z" fill="#E6EDF3"/>
+    <rect x="79" y="77" width="16" height="9" rx="1.5" fill="url(#cyanAccent)"/>
   </g>
 
-  <!-- Left geometric monogram -->
-  <rect x="84" y="76" width="128" height="128" rx="18" fill="#11151C" stroke="#1E2530" stroke-width="1.5"/>
-  <rect x="86" y="78" width="124" height="124" rx="16" fill="none" stroke="#06B6D4" stroke-opacity="0.35"/>
-  <text x="148" y="156" font-family="JetBrains Mono, Consolas, monospace" font-size="52" font-weight="700" fill="#E6EDF3" text-anchor="middle">N<tspan fill="#06B6D4">_</tspan></text>
+  <!-- Center: Identity & Subtitle -->
+  <g transform="translate(220, 0)">
+    <text x="0" y="88" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="12" letter-spacing="2.5" fill="#06B6D4">CYBERSECURITY · SYSTEMS · ENGINEERING</text>
+    <text x="0" y="138" font-family="'Segoe UI', 'Roboto', system-ui, sans-serif" font-size="48" font-weight="700" letter-spacing="3.5" fill="#E6EDF3">MOHD NABIL</text>
+    <rect x="0" y="156" width="540" height="2" fill="url(#accentRule)"/>
+    <text x="0" y="188" font-family="'Segoe UI', 'Roboto', system-ui, sans-serif" font-size="16" font-weight="500" fill="#8B949E">Cybersecurity Student · Systems &amp; Security Tooling · Chrome Extension Dev</text>
+    <text x="0" y="216" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="12.5" fill="#8B949E">
+      <tspan fill="#38BDF8">nabvbl.my</tspan>
+      <tspan fill="#212936">  |  </tspan>
+      <tspan>github.com/nabvbl</tspan>
+      <tspan fill="#212936">  |  </tspan>
+      <tspan>UNIMY · Shah Alam</tspan>
+    </text>
+  </g>
 
-  <!-- Name & Tagline -->
-  <text x="244" y="130" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="52" font-weight="700" letter-spacing="4" fill="#E6EDF3">MOHD NABIL</text>
-  <rect x="244" y="148" width="460" height="2" fill="url(#accentLine)"/>
-  <text x="244" y="182" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="17" fill="#8B949E">Cybersecurity Student · Systems &amp; Security Tooling · Chrome Extension Dev</text>
-  <text x="244" y="208" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#38BDF8">github.com/nabvbl  ·  Digital Forensics  ·  Reverse Engineering</text>
+  <!-- Right: Minimal monospace terminal-style telemetry block -->
+  <g transform="translate(918, 44)">
+    <rect x="0" y="0" width="306" height="192" rx="12" fill="#11151C" stroke="#212936" stroke-width="1.2"/>
+    <line x1="0" y1="30" x2="306" y2="30" stroke="#212936" stroke-width="1"/>
+    <circle cx="18" cy="15" r="3.5" fill="#212936"/>
+    <circle cx="31" cy="15" r="3.5" fill="#212936"/>
+    <circle cx="44" cy="15" r="3.5" fill="#06B6D4" fill-opacity="0.7"/>
+    <text x="290" y="19" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="11" fill="#8B949E" text-anchor="end">zsh — nabvbl</text>
 
-  <rect x="0" y="278" width="1280" height="2" fill="#1E2530"/>
+    <g font-family="'Cascadia Mono', 'Consolas', monospace" font-size="12.5">
+      <text x="18" y="56" fill="#06B6D4">$ whoami</text>
+      <text x="18" y="75" fill="#E6EDF3">mohd-nabil</text>
+
+      <text x="18" y="106" fill="#06B6D4">$ focus</text>
+      <text x="18" y="125" fill="#E6EDF3">systems / security / engineering</text>
+
+      <text x="18" y="156" fill="#06B6D4">$ portfolio</text>
+      <text x="18" y="175" fill="#38BDF8">nabvbl.my</text>
+    </g>
+  </g>
 </svg>

@@ -1,156 +1,162 @@
 <div align="center">
-  <img src="assets/profile-banner.png" alt="Mohd Nabil — Cybersecurity & Systems Tooling" width="100%" />
+  <img src="assets/profile-banner.png" alt="Mohd Nabil — Cybersecurity Student · Systems & Security Tooling · Chrome Extension Dev" width="100%" />
 
-  <br />
-  <br />
+  <br /><br />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Cybersecurity+Diploma+Student+%40+UNIMY+(CGPA+3.49);Building+Kestrel+%E2%80%94+64-Bit+Windows+Memory+Analyzer;Published+Chrome+Extension+Dev+(SnapNotes);Digital+Forensics+%C2%B7+Reverse+Engineering+%C2%B7+Recon+Tooling" alt="Typing SVG" />
-  </a>
+  <h3>Building software, exploring systems, and developing practical security tools.</h3>
+  <p>Cybersecurity student interested in systems engineering, reverse engineering, digital forensics, browser technologies, and software development.</p>
+
+  <p>
+    <a href="https://nabvbl.my">
+      <img src="assets/btn-portfolio.svg" alt="EXPLORE MY PORTFOLIO ↗" height="40" />
+    </a>
+  </p>
 
   <p>
     <a href="https://www.linkedin.com/in/mohd-nabil-bin-arjuna-68224726b">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="assets/btn-linkedin.svg" alt="LinkedIn" height="36" />
     </a>
+    &nbsp;
     <a href="mailto:mohdnabil805@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="assets/btn-email.svg" alt="Email" height="36" />
     </a>
+    &nbsp;
+    <a href="https://nabvbl.my">
+      <img src="assets/btn-website.svg" alt="Personal Portfolio — nabvbl.my" height="36" />
+    </a>
+    &nbsp;
     <a href="https://github.com/nabvbl/kestrel">
-      <img src="https://img.shields.io/badge/Featured-Kestrel_x64-06B6D4?style=for-the-badge&logo=rust&logoColor=white" alt="Kestrel" />
-    </a>
-    <a href="https://github.com/nabvbl/snapnotes">
-      <img src="https://img.shields.io/badge/Chrome_Web_Store-SnapNotes-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SnapNotes" />
+      <img src="assets/btn-kestrel.svg" alt="Featured Project — Kestrel (x64)" height="36" />
     </a>
   </p>
 </div>
 
 ---
 
-### 👋 About Me
+## About Me
 
-- 🎓 **Diploma in Computer Science (Cyber Security)** @ UNIMY — **Dean's List, CGPA 3.49**
-- 🔐 **Vice President**, UNIMY Cybersecurity Club &nbsp;|&nbsp; **SRC Representative**
-- 🛠️ Building practical security, forensics, and developer tools — from low-level **Win32 memory analyzers** to **zero-telemetry browser extensions**
-- 🧠 Core interests: **Digital Forensics, Reverse Engineering, Cryptography, and Vulnerability Assessment**
-
----
-
-### 🚀 Featured Projects
-
-#### 🦅 [Kestrel](https://github.com/nabvbl/kestrel) — `Rust` · `Tauri v2` · `Win32 API` · `React 19` · `TypeScript`
-> High-throughput 64-bit Windows process memory scanner, live structure dissector, and ASLR pointer analysis workstation.
-
-<details>
-<summary><strong>▶ Technical Highlights &amp; Architecture</strong></summary>
-
-- **Parallel Multi-Core Scanner:** Uses `rayon` chunked reads across `MEM_COMMIT` regions supporting `All Types`, `Int32`, `Int64`, `Float`, and `Double` with `get_scan_page` pagination.
-- **ASLR Pointer Scanner & Resolver:** Reverse-BFS pointer map scanner resolving `"module.exe"+base_offset -> [offsets...]` chains across process restarts, plus a dynamic 25ms background freeze loop.
-- **Native Win32 Integration:** `SeDebugPrivilege` elevation, `EnumWindows` application discovery, cached `ExtractIconExW` `.exe` icons, Live Hex Dump viewer, and `.kestrel` JSON workspace profiles.
-
-</details>
+- **Education:** Diploma in Computer Science (Cyber Security) at **UNIMY** — **Dean's List**, **CGPA 3.49**
+- **Leadership:** **Vice President**, UNIMY Cybersecurity Club · **Student Representative Council (SRC) Representative**
+- **Technical Focus:** Cybersecurity · Digital Forensics · Reverse Engineering · Systems & Security Tooling · Browser Extension Development
+- **Core Interests:** Win32 process internals and memory analysis, privacy-first local tooling, automated reconnaissance, and practical security engineering
 
 ---
 
-#### ⚡ [SnapNotes](https://github.com/nabvbl/snapnotes) — `Chrome Extension` · `JavaScript` · `Offline OCR`
-> Privacy-first Chrome extension for screenshot OCR, translation, and study notes. **Published on the Chrome Web Store** — 100% offline with zero data collection.
+## Featured Engineering Projects
 
-<details>
-<summary><strong>▶ Highlights</strong></summary>
+### <img src="assets/kestrel-mark.svg" alt="Kestrel emblem" width="24" height="24" align="absmiddle" /> &nbsp;[Kestrel](https://github.com/nabvbl/kestrel) — Flagship Systems Tool
 
-- Captures screen regions directly inside the browser and extracts text locally without sending user data to external servers.
-- Built for fast student workflows: capture, OCR, translate, and organize notes in one lightweight extension.
+> A 64-bit Windows process memory scanner, live struct dissector, and reverse-engineering workstation.
 
-</details>
+<a href="https://github.com/nabvbl/kestrel">
+  <img src="assets/project-kestrel.png" alt="Kestrel — 64-bit Windows process memory scanner, live struct dissector, and ASLR pointer workstation" width="100%" />
+</a>
 
----
+- **Stack:** `Rust` · `Tauri v2` · `Win32 API` · `React 19` · `TypeScript` · `Tailwind CSS v4`
+- **Memory Engine:** Parallel `rayon` chunked scanning across `MEM_COMMIT` regions (`All Types`, `Int32`, `Int64`, `Float`, `Double`) with paginated IPC (`get_scan_page`).
+- **Inspection & Dissection:** Live `-0x40` to `+0x100` **Struct Peeker**, Hex + ASCII viewer (`read_memory_chunk`), and Loaded Modules browser.
+- **ASLR & Workspaces:** Reverse-BFS pointer scanner resolving `"module.exe"+base_offset -> [offsets...]` chains, configurable `25ms` freeze loop, `SeDebugPrivilege` elevation, `EnumWindows` / `ExtractIconExW` process discovery, and `.kestrel` JSON profiles.
+- **Repository:** [`github.com/nabvbl/kestrel`](https://github.com/nabvbl/kestrel)
 
-#### 🕵️ [Skyra — Bug Bounty Recon Tool](https://github.com/nabvbl/skyra) — `Bash` · `Linux` · `subfinder` · `httpx` · `nuclei`
-> Automated subdomain enumeration and vulnerability scanning pipeline tested against real HackerOne scope targets.
+<br />
 
-<details>
-<summary><strong>▶ Pipeline</strong></summary>
+### [SnapNotes](https://github.com/nabvbl/snapnotes) — Chrome Extension · [Chrome Web Store ↗](https://chromewebstore.google.com/detail/beeecpdopcpnffelegcphkgficlclcjm)
 
-- Chains `subfinder` → `httpx` → `nuclei` into a repeatable, modular recon workflow for rapid attack-surface mapping.
+> Privacy-first Chrome extension for drag-select screenshot OCR, translation, and searchable local study notes. **Published on the Chrome Web Store** — 100% on-device with zero telemetry.
 
-</details>
+<a href="https://chromewebstore.google.com/detail/beeecpdopcpnffelegcphkgficlclcjm">
+  <img src="assets/project-snapnotes.png" alt="SnapNotes — Privacy-first Chrome extension for offline screenshot OCR" width="100%" />
+</a>
 
----
+- **Stack:** `Chrome Extension (Manifest V3)` · `JavaScript` · `Tesseract.js (WASM)` · `IndexedDB`
+- **Capabilities:** Drag-select OCR (`Alt+Shift+S`) with live overlay and PDF fallback panel modes, bundled offline Tesseract.js engine (no remote uploads), `IndexedDB` full-text note search, auto subject tagging, Smart Format, and Google Translate shortcut.
+- **Links:** [`github.com/nabvbl/snapnotes`](https://github.com/nabvbl/snapnotes) · [`Chrome Web Store`](https://chromewebstore.google.com/detail/beeecpdopcpnffelegcphkgficlclcjm)
 
-#### 🔑 [pwguard](https://github.com/nabvbl/pwguard) — `Python` · `Security` · `HIBP k-Anonymity`
-> Password audit utility that checks credentials safely using the Have I Been Pwned k-anonymity API without ever transmitting plaintext passwords.
+<br />
 
----
+### Skyra — Bug Bounty Reconnaissance Pipeline (`Private Repository`)
 
-### 📦 More Projects
+> Automated subdomain enumeration and vulnerability scanning pipeline tested against authorized HackerOne scope targets.
 
-| Project | Stack | Summary |
-| :--- | :--- | :--- |
-| 🔐 [Visual Cryptography](https://github.com/nabvbl/visual-cryptography-python) | `Python` `Pillow` `NumPy` `Tkinter` | Image encryption and decryption using visual cryptography shares. |
-| 📊 [Boss Tracker](https://github.com/nabvbl/bosstracker) | `Flask` `SQLite` | Trading performance dashboard with auto MT5 balance import, equity curve, and win-rate analytics. |
-| 📧 [Mailbox](https://github.com/nabvbl/mailbox) | `Flask` `IMAP` | Multi-account email & OTP hub with automatic OTP extraction and credential store. |
+<img src="assets/project-skyra.png" alt="Skyra — Automated bug bounty reconnaissance pipeline terminal output" width="100%" />
 
----
+- **Stack:** `Bash` · `Linux` · `subfinder` · `httpx` · `waybackurls` · `nuclei`
+- **Architecture:** Modular CLI workflow chaining `subfinder → httpx → waybackurls → nuclei` for rapid attack-surface discovery and repeatable reconnaissance.
 
-### 🛠️ Tech Stack
+<br />
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Systems &amp; Security</strong><br /><br />
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tauri_v2-24C8D8?style=flat-square&logo=tauri&logoColor=black" />
-      <img src="https://img.shields.io/badge/Win32_API-0078D6?style=flat-square&logo=windows&logoColor=white" />
-      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-    </td>
-    <td align="center" width="33%">
-      <strong>Web &amp; Extensions</strong><br /><br />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Chrome_Ext-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-    </td>
-    <td align="center" width="33%">
-      <strong>Backend &amp; Data</strong><br /><br />
-      <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-    </td>
-  </tr>
-</table>
+### pwguard — Local Credential Audit Utility (`Private Repository`)
+
+> Local-only password manager audit and rotation tracker built to identify compromised, weak, and reused credentials without exposing plaintext passwords.
+
+<img src="assets/project-pwguard.png" alt="pwguard — Local Flask and SQLite password audit dashboard" width="100%" />
+
+- **Stack:** `Python` · `Flask` · `SQLite` · `HIBP k-Anonymity API`
+- **Implementation:** Binds strictly to `127.0.0.1`, imports Google Password Manager CSV exports, queries Have I Been Pwned using 5-character SHA-1 k-anonymity prefixes, tracks password rotation status, and includes a client-side crypto password generator.
 
 ---
 
-### 📈 GitHub Activity & Telemetry
+## More Projects
+
+- **[Visual Cryptography](https://github.com/nabvbl/visual-cryptography-python)** · `Python` `Pillow` `NumPy` `Tkinter` — Encrypts and reconstructs black-and-white images using two visual cryptography shares.
+- **Boss Tracker** *(Private Repository)* · `Python` `Flask` `SQLite` `MT5` — Real-time trading operations dashboard with automated MetaTrader 5 balance import, equity curve, win-rate, and deposit-aware P&L analytics.
+- **Mailbox / MailVault** *(Private Repository)* · `Flask` `SQLite` `IMAP` / `Next.js` `Fastify` `PostgreSQL` — Multi-account Gmail and OTP hub with automatic OTP extraction and encrypted credential management.
+
+---
+
+## Technical Arsenal
+
+**Systems & Security**
+`Rust` · `Tauri v2` · `Win32 API` · `Python` · `Bash` · `Linux` · `Digital Forensics` · `Reverse Engineering` · `subfinder` · `httpx` · `nuclei` · `HIBP k-Anonymity`
+
+**Web & Extension Engineering**
+`TypeScript` · `JavaScript` · `React 19` · `Tailwind CSS` · `HTML / CSS` · `Chrome Extensions (MV3)` · `Tesseract.js (WASM)` · `IndexedDB`
+
+**Backend & Infrastructure**
+`Flask` · `SQLite` · `PostgreSQL` · `IMAP` · `REST APIs` · `Git` · `Docker` · `Tailscale`
+
+---
+
+## GitHub Activity & Telemetry
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nabvbl&show_icons=true&theme=tokyonight&bg_color=0D1117&border_color=1E2530&title_color=06B6D4&icon_color=38BDF8&text_color=E6EDF3&hide_border=false" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabvbl&layout=compact&theme=tokyonight&bg_color=0D1117&border_color=1E2530&title_color=06B6D4&text_color=E6EDF3&hide_border=false" alt="Top Languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=nabvbl&theme=tokyonight&background=0D1117&border=1E2530&ring=06B6D4&fire=38BDF8&currStreakLabel=06B6D4&sideLabels=E6EDF3&currStreakNum=E6EDF3&dates=8B949E" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nabvbl&bg_color=0D1117&color=8B949E&line=06B6D4&point=38BDF8&area=true&area_color=06B6D4&hide_border=false&border_color=212936" alt="Mohd Nabil GitHub Contribution Graph" width="100%" />
+  <br /><br />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nabvbl&show_icons=true&bg_color=0D1117&border_color=212936&title_color=06B6D4&icon_color=38BDF8&text_color=E6EDF3&hide_border=false" alt="Mohd Nabil GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nabvbl&layout=compact&bg_color=0D1117&border_color=212936&title_color=06B6D4&text_color=E6EDF3&hide_border=false" alt="Top Languages" />
 </div>
 
 ---
 
-### 📚 Certifications
+## Education & Certifications
+
+**Academic & Campus Recognition**
+- **Diploma in Computer Science (Cyber Security)** — UNIMY *(Dean's List · CGPA 3.49)*
+- **Top 1 Best Poster** — Faculty Defense Showcase *(Web-Based Vulnerability Scanner, final-year project)*
+- **Leadership** — Vice President, UNIMY Cybersecurity Club · Student Representative Council (SRC) Representative
 
 <details open>
-<summary><strong>▶ 6 Verified Security &amp; Computing Certifications</strong></summary>
+<summary><strong>6 Verified Security &amp; Computing Certifications</strong></summary>
 
 | Certification | Issuer | Date |
 | :--- | :--- | :--- |
-| 🛡️ **Microsoft SC-900** — Security, Compliance &amp; Identity Fundamentals | Microsoft | May 2025 |
-| 🔍 **Ethical Hacking Fundamentals** | LearnKartS | May 2025 |
-| 🔐 **Introduction to Cryptography** | University of Leeds | May 2025 |
-| 🗄️ **Introduction to Databases** | Meta | Dec 2024 |
-| 🌐 **IoT Devices (with Honors)** | University of Illinois | Jul 2024 |
-| 🧠 **Security Governance &amp; Compliance** | UC Irvine | Jan 2024 |
+| **Microsoft SC-900** — Security, Compliance &amp; Identity Fundamentals | Microsoft | May 2025 |
+| **Ethical Hacking Fundamentals** | LearnKartS | May 2025 |
+| **Introduction to Cryptography** | University of Leeds | May 2025 |
+| **Introduction to Databases** | Meta | Dec 2024 |
+| **IoT Devices (with Honors)** | University of Illinois | Jul 2024 |
+| **Security Governance &amp; Compliance** | UC Irvine | Jan 2024 |
 
 </details>
 
 ---
 
 <div align="center">
-  <sub>Built with focus in Cyber Security &amp; Systems Engineering · <a href="mailto:mohdnabil805@gmail.com">mohdnabil805@gmail.com</a></sub>
+  <p><strong>Full Personal Portfolio &amp; Work Log</strong></p>
+  <p>
+    <a href="https://nabvbl.my">
+      <img src="assets/btn-portfolio.svg" alt="EXPLORE MY PORTFOLIO ↗" height="38" />
+    </a>
+  </p>
+  <sub>Mohd Nabil · <a href="https://nabvbl.my">nabvbl.my</a> · <a href="mailto:mohdnabil805@gmail.com">mohdnabil805@gmail.com</a></sub>
 </div>
