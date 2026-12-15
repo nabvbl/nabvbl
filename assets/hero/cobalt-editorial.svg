@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="336" viewBox="0 0 900 336" role="img" aria-labelledby="title desc">
+  <title id="title">Mohd Nabil — Software. Systems. Security.</title>
+  <desc id="desc">An editorial title on obsidian with the official cobalt NABVBL mark on a pale drafting field.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="900" height="336" rx="12"/></clipPath>
+    <clipPath id="mark-field"><rect x="600" width="300" height="336"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#11151E" d="M0 0h900v336H0z"/>
+    <path fill="#2854D8" d="M0 0h600v7H0z"/>
+    <g clip-path="url(#mark-field)">
+      <path fill="#E8EDFA" d="M600 0h300v336H600z"/>
+      <g fill="none" stroke="#2854D8">
+        <path opacity=".19" d="M600 55h300M600 276h300M648 0v336M852 0v336"/>
+        <path opacity=".28" d="M600 85c125 0 138 192 300 192M600 62c145 0 155 192 300 192"/>
+        <path opacity=".65" d="M642 55h12m-6-6v12m198 215h12m-6-6v12"/>
+      </g>
+      <svg viewBox="0 0 479.46 479.46" x="634" y="81" width="232" height="232"><g transform="translate(43.22999999999999 69.72999999999999)" fill="#2854d8"><path d="M44 62 L44 338 L121 338 L121 249 L122 248 L123 249 L127 268 L129 272 L129 275 L140 299 L143 302 L144 305 L148 310 L161 322 L175 330 L177 330 L180 332 L189 335 L197 336 L198 337 L215 338 L216 339 L248 339 L248 338 L240 338 L239 337 L234 337 L225 334 L221 334 L212 330 L210 330 L205 327 L203 327 L188 319 L167 303 L155 291 L142 275 L129 254 L128 250 L120 235 L120 233 L117 228 L117 226 L114 221 L111 212 L105 201 L103 194 L98 185 L98 183 L86 158 L83 149 L77 138 L74 129 L64 109 L64 107 L56 91 L56 89 L52 82 L52 80 L49 75 L49 73 L45 66 Z M0 31 L0 32 L2 31 L12 31 L13 32 L23 33 L43 42 L56 51 L59 52 L66 58 L69 59 L76 65 L80 67 L122 101 L142 120 L143 120 L192 169 L192 170 L206 184 L214 194 L244 226 L244 227 L286 273 L286 274 L318 306 L328 314 L340 322 L361 332 L370 335 L377 336 L378 337 L386 337 L387 338 L391 338 L392 337 L392 6 L287 6 L287 185 L286 186 L276 156 L266 135 L266 133 L254 110 L240 88 L226 70 L208 51 L183 31 L172 25 L170 23 L165 21 L163 19 L143 10 L128 5 L121 4 L120 3 L109 2 L108 1 L100 1 L99 0 L79 0 L78 1 L69 1 L68 2 L58 3 L57 4 L54 4 L53 5 L50 5 L41 8 L21 17 Z" /></g></svg>
+    </g>
+    <g font-family="system-ui, 'Segoe UI', sans-serif">
+      <text x="46" y="69" fill="#BCC8E2" font-size="22" font-weight="650" letter-spacing="4">NABVBL</text>
+      <path d="M46 99h492" stroke="#3D4A65"/>
+      <text x="43" y="191" fill="#F4F6FB" font-size="77" font-weight="740" letter-spacing="-3.5">Mohd Nabil</text>
+      <text x="47" y="252" fill="#CAD7F7" font-size="42" font-weight="480" letter-spacing="-1.3">Software. Systems. Security.</text>
+      <path d="M47 288h53" stroke="#527AFF" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
