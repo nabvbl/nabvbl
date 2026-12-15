@@ -1,36 +1,35 @@
-# NABVBL profile design system
+# NABVBL sculptural engineering design system
 
-The profile introduces Mohd Nabil through a short identity panel, a few projects with public evidence, and links to the engineering archive. Use the portfolio for longer case studies and the profile for a quick technical read.
+## Colour and material
 
-## Brand and typography
-
-| Role | Value | Use |
+| Role | Reference | Application |
 | --- | --- | --- |
-| Official cobalt | `#2854D8` | Logo, hero rule, active region, diagram strokes |
-| Obsidian | `#11151E` | Hero text field |
-| Deep graphite blue | `#15213D` | Kestrel memory diagram |
-| Pale blue | `#E8EDFA` | Hero logo field |
-| Platinum | `#F4F6FB` | Hero title |
-| Steel blue | `#BCC8E2` | Secondary hero type |
+| Official cobalt | `#2854D8` | Original NABVBL brand SVG and geometry reference |
+| Obsidian | `#080C14` | Approximate shadows sampled from the hero |
+| Platinum | `#F0F0F2` | Approximate high-value hero typography |
+| Steel | `#C3C7D2` | Approximate hero supporting copy |
+| Product accents | Kestrel cyan and SnapNotes lime | Original UI accents in the public project captures |
 
-The original supplied SVG lives at `assets/brand/NABVBL-05C-cobalt.svg`. Its paths, view box, fill, and transparent canvas are preserved. The same cobalt is present in fully opaque pixels of the supplied PNG. The hero places the original mark on a solid pale field so it has the same contrast in GitHub light and dark themes.
+The hero carries the material texture, subtle construction lines, and directional cobalt lighting. Its title sits in the quiet dark left field. Larger curved surfaces lead into the sculptural mark at right. The delivery asset preserves the entire 3:1 source composition. Product images preserve their original colours and use real interfaces as evidence of what the prose describes.
 
-GitHub sets the README typography. SVGs use system sans-serif fonts with no font requests. The three illustrations have fixed internal coordinates and scale to their container. Pair diagram labels with descriptive alt text and explain the capability in the surrounding Markdown.
+## Type, spacing, and structure
 
-## Asset generation
+The supplied hero typography remains part of the artwork. Important identity and project information also appear in selectable text. GitHub controls the README system type, margins, link colours, and heading dividers. H2 headings divide work, capabilities, research, activity, and contact. H3 headings introduce projects, followed by a compact platform and release line. Body text uses short paragraphs, and native disclosures keep additional project and career information available.
 
-Run `python scripts/build-hero.py` from the repository root with Python 3.10 or later. The script embeds the official logo in the hero and writes deterministic UTF-8 SVG. Commit the generated hero with its source changes. Project diagrams in `assets/projects/` are hand-authored SVGs. Keep SVG illustrations self-contained and use relative paths in the README so GitHub resolves them against the branch being reviewed.
+There is no custom icon set. The official mark is the central brand reference, and the product visuals show their own UI. Native GitHub heading rules separate major sections. Regular paragraph breaks control spacing without empty rows or forced line breaks.
 
-## Content maintenance
+## Responsive artwork
 
-- Feature a project when there is a source repository, release, product page, or other evidence a reader can inspect. Start with the problem and explain the implementation in one or two short paragraphs. Add a diagram when it clarifies the project.
-- Use the research interests section for work in progress. Add a separate dated item with a public link when a publication, advisory, or write-up is available.
-- When updating engineering activity, verify the repository count via the [public GitHub profile API](https://api.github.com/users/nabvbl) and update its date. Link to the source release directly. GitHub provides the live repository index and contribution history.
-- The profile uses no scheduled workflows. The dated repository count needs occasional manual updates, and the README renders without external widgets or calls to GitHub's API from the page.
+The single-column README follows GitHub’s available width. The hero and Kestrel excerpt scale down together with the article. SnapNotes is capped at 480 px wide and scales below that. Images have alt text. The hero’s smallest embedded line is fine detail at phone widths, so the readable introduction and project summaries carry the profile’s meaning. The assets are self-contained and the same files are served in both themes. GitHub supplies the surrounding surfaces, body contrast, and focus treatment.
 
-## Review previews
+## Asset production
 
-The comparison images show the same opening portion of each README at the same viewport width. The baseline is commit `a6ec784`. Both previews use HTML from GitHub's Markdown API and GitHub-style CSS.
+`scripts/prepare-artwork.py` uses Python and Pillow with WebP support. The public repo includes the optimised outputs. The local review ZIP includes all three generator inputs under `source-artwork/`. The Kestrel PNG input is a still extracted at approximately 00:09.333 from the [pinned public MP4](https://github.com/nabvbl/kestrel/blob/516bd9108150c1e5141e0c49c59154cd03ca2c2b/public/brand/kestrel-demo.mp4). The SnapNotes PNG is the [pinned repository screenshot](https://github.com/nabvbl/snapnotes/blob/141348096c00998c9af8a9ec96cb972c6b24a31e/screenshots/screenshot-1.png). Run from the repository or ZIP root:
 
-- [Desktop comparison, light theme](desktop-comparison.webp)
-- [Mobile comparison, dark theme](mobile-comparison.webp)
+```sh
+python scripts/prepare-artwork.py --hero source-artwork/reference-a.png --kestrel source-artwork/kestrel-demo-frame.png --snapnotes source-artwork/snapnotes-original.png
+```
+
+For future features, add a release or evidence link beside the project, explain the implementation in text, and add a local graphic when it clarifies the work. For published research, append dated entries with primary links under Security work and research interests. Update the repository snapshot with a date and a verified count.
+
+The [review packet](review/IMPLEMENTATION_HANDOVER.md) records the audited snapshot, visual evidence, and remaining limitations.
