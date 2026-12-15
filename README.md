@@ -1,158 +1,82 @@
-<div align="center">
-  <img src="assets/profile-banner.png" alt="Mohd Nabil — Cybersecurity Student · Systems & Security Tooling · Chrome Extension Dev" width="100%" />
+![Cobalt NABVBL mark beside Mohd Nabil and the words “Software. Systems. Security.”](assets/hero/cobalt-editorial.svg)
 
-  <br /><br />
+I’m **Mohd Nabil**. I build Windows inspection tools, browser extensions that process data locally, and automations for day-to-day operations.
 
-  <h3>Building software, exploring systems, and developing practical security tools.</h3>
-  <p>Final-year Cybersecurity student interested in systems engineering, reverse engineering, digital forensics, AI automation, and application security.</p>
+[Portfolio](https://nabvbl.my/) · [LinkedIn](https://www.linkedin.com/in/nabvbl/)
 
-  <p>
-    <a href="https://nabvbl.my">
-      <img src="assets/btn-portfolio.svg" alt="EXPLORE MY PORTFOLIO ↗" height="40" />
-    </a>
-  </p>
+## Selected engineering projects
 
-  <p>
-    <a href="https://www.linkedin.com/in/mohd-nabil-bin-arjuna-68224726b">
-      <img src="assets/btn-linkedin.svg" alt="LinkedIn" height="38" />
-    </a>
-    &nbsp;
-    <a href="mailto:mohdnabil805@gmail.com">
-      <img src="assets/btn-email.svg" alt="Email" height="38" />
-    </a>
-    &nbsp;
-    <a href="https://nabvbl.my">
-      <img src="assets/btn-website.svg" alt="Personal Portfolio — nabvbl.my" height="38" />
-    </a>
-  </p>
-</div>
+### Kestrel
 
----
+![Kestrel diagram showing a process memory map with a selected region connected to a structure view.](assets/projects/kestrel.svg)
 
-## Experience
+A Windows x64 workstation for inspecting live process memory. Its Rust backend scans memory in parallel through Win32 APIs.
 
-**IT & AI Operations Intern — AdDar Global Sdn. Bhd. (Addar Beauty)** · Kuala Lumpur · *Sep 2026 – Dec 2026*
+The Tauri v2 interface brings typed values, hex and ASCII views, and loaded modules into one workspace. Pointer-chain inspection traces values back to a module.
 
-- **Application Security (OWASP A01):** Conducted a security audit on an internal PHP/MySQL CRM and remediated Broken Access Control vulnerabilities by engineering **Role-Based Access Control (RBAC)** across sales agent and admin tiers.
-- **AI & Messaging Workflows:** Architected multi-agent AI customer service and sales workflows across WhatsApp and social channels, plus an 18-branch comment classification engine with keyword/negation filtering and 48-hour cooldown deduplication.
-- **Operations Automation:** Automated daily e-commerce order reconciliation via Google Apps Script (`100+` daily transactions, eliminating ~1.5 hours of daily manual audit work) and deployed a Python + Linux cron scheduler across `10` official brand pages.
-- **Technical Leadership:** Interviewed and technically evaluated prospective IT interns and authored system SOPs and handover documentation.
+[Source](https://github.com/nabvbl/kestrel) · [Windows release v1.0.0](https://github.com/nabvbl/kestrel/releases/tag/v1.0.0) · [Security policy](https://github.com/nabvbl/kestrel/security/policy)
 
----
+### SnapNotes
 
-## Featured Engineering Projects
+![SnapNotes diagram showing a drag selection, extracted text, and a saved note.](assets/projects/snapnotes.svg)
 
-### <img src="assets/kestrel-mark.svg" alt="Kestrel emblem" width="24" height="24" align="absmiddle" /> &nbsp;[Kestrel](https://github.com/nabvbl/kestrel) — Flagship Systems Tool
+A Chrome extension that turns text in slides, PDFs, and videos into searchable notes. Drag-select a region and bundled Tesseract.js extracts the text on-device.
 
-> A 64-bit Windows process memory scanner, live struct dissector, and reverse-engineering workstation.
+Notes live in IndexedDB and can be grouped by subject. The extension also provides a shortcut to Google Translate.
 
-<a href="https://github.com/nabvbl/kestrel">
-  <img src="assets/project-kestrel.png" alt="Kestrel — 64-bit Windows process memory scanner, live struct dissector, and ASLR pointer workstation" width="100%" />
-</a>
+[Source](https://github.com/nabvbl/snapnotes) · [Chrome Web Store](https://chromewebstore.google.com/detail/beeecpdopcpnffelegcphkgficlclcjm) · [Privacy policy](https://nabvbl.github.io/snapnotes-privacy/)
 
-- **Stack:** `Rust` · `Tauri v2` · `Win32 API` · `React 19` · `TypeScript` · `Tailwind CSS v4`
-- **Memory Engine:** Parallel `rayon` chunked scanning across `MEM_COMMIT` regions (`All Types`, `Int32`, `Int64`, `Float`, `Double`) with paginated IPC (`get_scan_page`).
-- **Inspection & Dissection:** Live `-0x40` to `+0x100` **Struct Peeker**, Hex + ASCII viewer (`read_memory_chunk`), and Loaded Modules browser.
-- **ASLR & Workspaces:** Reverse-BFS pointer scanner resolving `"module.exe"+base_offset -> [offsets...]` chains, configurable `25ms` freeze loop, `SeDebugPrivilege` elevation, `EnumWindows` / `ExtractIconExW` process discovery, and `.kestrel` JSON profiles.
-- **Repository:** [`github.com/nabvbl/kestrel`](https://github.com/nabvbl/kestrel)
+### Visual Cryptography
 
-<br />
+A Python desktop prototype that splits a black-and-white image into two visual shares and reconstructs it by combining them. Tkinter handles image selection and display. Pillow and NumPy handle image conversion and reconstruction.
 
-### [SnapNotes](https://github.com/nabvbl/snapnotes) — Chrome Extension · [Chrome Web Store ↗](https://chromewebstore.google.com/detail/beeecpdopcpnffelegcphkgficlclcjm)
+[Source and example output](https://github.com/nabvbl/visual-cryptography-python)
 
-> Privacy-first Chrome extension for drag-select screenshot OCR, translation, and searchable local study notes. **Published on the Chrome Web Store** — 100% on-device with zero telemetry.
+<details>
+<summary>More work documented in the portfolio</summary>
 
-<a href="https://chromewebstore.google.com/detail/beeecpdopcpnffelegcphkgficlclcjm">
-  <img src="assets/project-snapnotes.png" alt="SnapNotes — Privacy-first Chrome extension for offline screenshot OCR" width="100%" />
-</a>
-
-- **Stack:** `Chrome Extension (Manifest V3)` · `JavaScript` · `Tesseract.js (WASM)` · `IndexedDB`
-- **Capabilities:** Drag-select OCR (`Alt+Shift+S`) with live overlay and PDF fallback panel modes, bundled offline Tesseract.js engine (no remote uploads), `IndexedDB` full-text note search, auto subject tagging, Smart Format, and Google Translate shortcut.
-- **Links:** [`github.com/nabvbl/snapnotes`](https://github.com/nabvbl/snapnotes) · [`Chrome Web Store`](https://chromewebstore.google.com/detail/beeecpdopcpnffelegcphkgficlclcjm)
-
-<br />
-
-### Skyra — Self-Hosted AI Assistant & Recon Pipeline (`Private Repository`)
-
-> Self-hosted personal AI assistant on Oracle Cloud ARM paired with an automated bug bounty reconnaissance pipeline tested against authorized HackerOne scope targets.
-
-<img src="assets/project-skyra.png" alt="Skyra — Self-hosted AI assistant and automated bug bounty reconnaissance pipeline" width="100%" />
-
-- **Stack:** `Oracle Cloud (OCI)` · `Python` · `Bash` · `Linux` · `subfinder` · `httpx` · `waybackurls` · `nuclei`
-- **Architecture:** Multi-provider LLM routing with Telegram gateway and automated failover powering MT5 balance collectors, XAUUSD news alerts, Tuya IoT control, and a repeatable `subfinder → httpx → waybackurls → nuclei` attack-surface mapping pipeline.
-
-<br />
-
-### pwguard — Local Credential Audit Utility (`Private Repository`)
-
-> Local-only password manager audit and rotation tracker built to identify compromised, weak, and reused credentials without exposing plaintext passwords.
-
-<img src="assets/project-pwguard.png" alt="pwguard — Local Flask and SQLite password audit dashboard" width="100%" />
-
-- **Stack:** `Python` · `Flask` · `SQLite` · `HIBP k-Anonymity API`
-- **Implementation:** Binds strictly to `127.0.0.1`, imports Google Password Manager CSV exports, queries Have I Been Pwned using 5-character SHA-1 k-anonymity prefixes, tracks password rotation status, and includes a client-side crypto password generator.
-
----
-
-## More Projects
-
-- **Web-Based Vulnerability Scanner** *(Final Year Project · Top 1 Best Poster)* · `Python` `Nmap` — Automated network-layer security auditing prototype with log analysis, severity classification, and centralized remediation dashboard.
-- **MailVault / Mailbox** *(Private Repository)* · `Next.js` `Fastify` `PostgreSQL` `Prisma` `Docker` / `Flask` `IMAP` — Self-hosted multi-Gmail vault with unified three-pane inbox, one-click OTP extraction, encrypted credentials, `Argon2` password hashing, and localhost-bound `Tailscale` isolation.
-- **Boss Tracker** *(Private Repository)* · `Python` `Flask` `SQLite` `MQL5` — Real-time trading operations dashboard with automated MT5 balance import via REST API, equity curve, win-rate, and deposit-aware P&L analytics.
-- **[Visual Cryptography](https://github.com/nabvbl/visual-cryptography-python)** · `Python` `Pillow` `NumPy` `Tkinter` — Encrypts and reconstructs black-and-white images using two visual cryptography shares.
-
----
-
-## Technical Arsenal
-
-**Systems & Security**
-`Rust` · `Tauri v2` · `Win32 API` · `Python` · `Bash` · `Linux (Ubuntu/Debian)` · `OWASP Top 10` · `RBAC` · `VAPT` · `Digital Forensics` · `Reverse Engineering` · `Nmap` · `Nuclei` · `Burp Suite` · `subfinder` · `httpx` · `HIBP k-Anonymity`
-
-**Web, AI & Extension Engineering**
-`TypeScript` · `JavaScript` · `React 19` · `Next.js` · `Tailwind CSS` · `Chrome Extensions (MV3)` · `Tesseract.js (WASM)` · `IndexedDB` · `LLM API & Multi-Agent Workflows` · `Google Apps Script`
-
-**Backend & Infrastructure**
-`Flask` · `Fastify` · `PHP` · `SQL` · `PostgreSQL` · `SQLite` · `Prisma` · `MQL5` · `IMAP` · `REST APIs` · `Docker` · `Tailscale` · `Oracle Cloud (OCI)` · `Git`
-
----
-
-## GitHub Activity & Telemetry
-
-<div align="center">
-  <img src="assets/github-telemetry.svg" alt="Mohd Nabil GitHub Contribution Graph, Account Telemetry, and Language Distribution" width="100%" />
-</div>
-
----
-
-## Education & Certifications
-
-**Academic & Campus Recognition**
-- **Diploma in Computer Science (Cyber Security)** — UNIMY *(Jul 2023 – Expected Dec 2026 · CGPA 3.49 · Dean's List, 2 consecutive semesters)*
-- **Top 1 Best Poster** — Faculty Defense Showcase *(Web-Based Vulnerability Scanner, final-year project)*
-- **Leadership** — Vice President, UNIMY Cybersecurity Club *(2025 – 2026)* · Student Representative Council (SRC) Representative *(2024 / 2025)*
-
-<details open>
-<summary><strong>6 Verified Security &amp; Computing Certifications</strong></summary>
-
-| Certification | Issuer | Date |
-| :--- | :--- | :--- |
-| **Microsoft SC-900** — Security, Compliance &amp; Identity Fundamentals | Microsoft | May 2025 |
-| **Ethical Hacking Fundamentals** | LearnKartS | May 2025 |
-| **Introduction to Cryptography** | University of Leeds | May 2025 |
-| **Introduction to Databases** | Meta | Dec 2024 |
-| **IoT Devices (with Honors)** | University of Illinois | Jul 2024 |
-| **Security Governance &amp; Compliance** | UC Irvine | Jan 2024 |
+- [pwguard](https://nabvbl.my/#pwguard) · Local password audit and rotation tracker that checks breach exposure using the HIBP k-anonymity API.
+- [MailVault](https://nabvbl.my/#mailvault) · Self-hosted inbox for multiple Gmail accounts.
+- [Boss Tracker](https://nabvbl.my/#boss-tracker) · Trading operations dashboard with MT5 balance imports.
+- [Web-Based Vulnerability Scanner](https://nabvbl.my/#vulnerability-scanner) · Final-year security auditing prototype, now archived.
 
 </details>
 
----
+## Technical capabilities
 
-<div align="center">
-  <p><strong>Full Personal Portfolio &amp; Work Log</strong></p>
-  <p>
-    <a href="https://nabvbl.my">
-      <img src="assets/btn-portfolio.svg" alt="EXPLORE MY PORTFOLIO ↗" height="38" />
-    </a>
-  </p>
-  <sub>Mohd Nabil · <a href="https://nabvbl.my">nabvbl.my</a> · <a href="mailto:mohdnabil805@gmail.com">mohdnabil805@gmail.com</a></sub>
-</div>
+- **Systems development** · Rust, Win32, Tauri v2, React, and TypeScript in Kestrel.
+- **Browser extensions and local data** · Manifest V3, JavaScript, WebAssembly OCR, and IndexedDB in SnapNotes.
+- **Application security** · Role-based access control in PHP/MySQL and reusable CI security checks in the [DevSecOps Toolkit](https://github.com/nabvbl/devsecops-toolkit/blob/main/docs/baseline.md).
+- **Workflow automation** · AI-assisted messaging, Google Apps Script reconciliation, and scheduled publishing with Python and Linux.
+
+<details>
+<summary>Experience, education, and certifications</summary>
+
+**IT & AI Operations Intern** · AdDar Global Sdn. Bhd. (Addar Beauty), Kuala Lumpur · Sep–Dec 2026
+
+- Audited an internal CRM for broken access control and implemented role-based permissions for sales agents and administrators.
+- Built AI-assisted customer service workflows and comment triage with keyword and negation filters and a deduplication window.
+- Automated order reconciliation with Google Apps Script and scheduled publishing across 10 brand pages with Python and Linux cron.
+- Wrote system procedures and handover documentation and helped assess prospective IT interns.
+
+**Diploma studies in Computer Science (Cyber Security)** · UNIMY
+
+- Dean’s List recognition with a 3.49 CGPA and Best Poster recognition for a final-year security auditing prototype.
+- Served as Vice President of the UNIMY Cybersecurity Club and represented the school on the Student Representative Council.
+- [Certification records](https://nabvbl.my/#certifications) cover Microsoft SC-900, ethical hacking, cryptography, databases, IoT, and security governance.
+
+</details>
+
+## Security research interests
+
+I’m exploring Windows internals, reverse engineering, and digital forensics. The hands-on work I share here includes live memory inspection in Kestrel and visual secret sharing in Python.
+
+## Engineering activity
+
+**Latest Kestrel release** · [v1.0.0](https://github.com/nabvbl/kestrel/releases/tag/v1.0.0) · 7 December 2026
+
+[8 public repositories](https://github.com/nabvbl?tab=repositories) as of 15 December 2026 · [GitHub contribution history](https://github.com/nabvbl)
+
+## Get in touch
+
+For collaboration on security tooling or software that takes repetitive work off someone’s plate, [email me](mailto:mohdnabil805@gmail.com) or see the [work log](https://nabvbl.my/diary).

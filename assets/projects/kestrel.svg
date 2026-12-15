@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="174" viewBox="0 0 900 174" role="img" aria-labelledby="title">
+  <title id="title">Kestrel process memory map and structure view</title>
+  <rect width="900" height="174" rx="10" fill="#15213D"/>
+  <path d="M36 153h828" stroke="#455A8A"/>
+  <g fill="#E5ECFF" font-family="system-ui, 'Segoe UI', sans-serif" font-size="31" font-weight="650">
+    <text x="37" y="45">Memory map</text>
+    <text x="642" y="45">Structure view</text>
+  </g>
+  <g fill="#26385E" stroke="#6982B9" stroke-width="1.5">
+    <rect x="38" y="67" width="77" height="61" rx="3"/>
+    <rect x="125" y="67" width="105" height="61" rx="3"/>
+    <rect x="240" y="67" width="104" height="61" rx="3" fill="#2854D8" stroke="#A7BDFF"/>
+    <rect x="354" y="67" width="84" height="61" rx="3"/>
+    <rect x="448" y="67" width="96" height="61" rx="3"/>
+    <rect x="641" y="63" width="222" height="69" rx="3"/>
+  </g>
+  <path d="M250 84h83m-83 13h83m-83 13h83M653 86h198m-198 23h198m-130-45v67" stroke="#9CB3E9" opacity=".65"/>
+  <path d="M292 128v12h299V98h50" fill="none" stroke="#ADC2FF" stroke-width="2"/>
+  <circle cx="641" cy="98" r="4" fill="#ADC2FF"/>
+  <path d="M665 75h36m-36 23h36m-36 23h36m70-46h55m-55 23h40m-40 23h65" stroke="#DAE4FF" stroke-width="3" stroke-linecap="round"/>
+</svg>
