@@ -16,6 +16,16 @@ Kestrel brings live memory scans and structure inspection into one desktop works
 
 [Source](https://github.com/nabvbl/kestrel) · [Security policy](https://github.com/nabvbl/kestrel/security/policy)
 
+### NexusADB
+
+Windows x64 · [v1.0.0 release](https://github.com/nabvbl/nexusadb/releases/tag/v1.0.0)
+
+NexusADB brings Android device management into one desktop workspace. Its Electron and TypeScript interface uses ADB for device telemetry, package management, debloating, file transfers, and diagnostics, with optional scrcpy screen mirroring.
+
+![NexusADB’s crimson-accented dashboard showing a connected Redmi 7, live battery and memory readings, and device controls.](assets/projects/nexusadb-dashboard.webp)
+
+[Source](https://github.com/nabvbl/nexusadb) · [Security policy](https://github.com/nabvbl/nexusadb/security/policy)
+
 ### SnapNotes
 
 Chrome extension · [Chrome Web Store](https://chromewebstore.google.com/detail/beeecpdopcpnffelegcphkgficlclcjm)
