@@ -12,7 +12,7 @@ Windows x64 · [v1.0.0 release](https://github.com/nabvbl/kestrel/releases/tag/v
 
 Kestrel brings live memory scans and structure inspection into one desktop workspace. Its Rust backend scans in parallel through Win32 APIs. The Tauri v2 interface lets you compare typed values, view raw bytes, and inspect loaded modules.
 
-![Kestrel’s cyan-accented interface showing memory scan results beside the live structure inspector.](assets/projects/kestrel-structure.webp)
+![Kestrel’s cyan-accented interface showing memory scan results beside the live structure inspector.](assets/projects/kestrel-workspace.webp)
 
 [Source](https://github.com/nabvbl/kestrel) · [Security policy](https://github.com/nabvbl/kestrel/security/policy)
 
